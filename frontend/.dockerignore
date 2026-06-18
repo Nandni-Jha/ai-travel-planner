@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+.env.production.local
+.env.development.local
+.DS_Store
+dist
+.git
+.gitignore
+README.md
+.next
+out
+*.log
+.turbo
+coverage
